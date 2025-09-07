@@ -1,0 +1,8 @@
+ID,Nama,Email,Usia,Kota
+1,  Andi Budianto,andi.b@example.com,25,Jakarta
+2,Citra Dewi,citra.d@example.com,30,Bandung
+3,  Budi Santoso,budi.s@example.com, ,Surabaya
+4,Dewi Lestari,dewi.l@example.com,28,YOGYAKARTA
+5,  Eko Pranoto,eko.p@example.com,35,  MEDAN
+6,Fani Susanti,fani.s@example.com,22,
+7,Gita Cahyani,gita.c@example.com,40,Jakarta
